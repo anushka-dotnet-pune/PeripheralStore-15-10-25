@@ -1,0 +1,6 @@
+@PeripheralStore_HostAddress = http://localhost:5253
+
+GET {{PeripheralStore_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
